@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pt
+*.pth
+*.mp4
+vehicle_dataset/
+runs/
